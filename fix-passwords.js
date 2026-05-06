@@ -1,9 +1,3 @@
-/**
- * Run this script once to fix demo account passwords in the database.
- * Usage: node fix-passwords.js
- *
- * Make sure server/.env has the correct DB credentials first.
- */
 
 const path = require('path')
 const { createRequire } = require('module')
